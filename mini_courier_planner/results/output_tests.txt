@@ -1,0 +1,18 @@
+test_dijkstra_known (test_all.TestGraph.test_dijkstra_known) ... ok
+test_dijkstra_vs_bellman_ford (test_all.TestGraph.test_dijkstra_vs_bellman_ford) ... ok
+test_no_stops (test_all.TestGraph.test_no_stops) ... ok
+test_tsp_valid_tour_and_ratio (test_all.TestGraph.test_tsp_valid_tour_and_ratio) ... ok
+test_dp_beats_or_ties_greedy (test_all.TestKnapsack.test_dp_beats_or_ties_greedy) ... ok
+test_edges (test_all.TestKnapsack.test_edges) ... ok
+test_matches_bruteforce (test_all.TestKnapsack.test_matches_bruteforce) ... ok
+test_plan_trips_covers_everything_once (test_all.TestKnapsack.test_plan_trips_covers_everything_once) ... ok
+test_textbook_case (test_all.TestKnapsack.test_textbook_case) ... ok
+test_sample_files (test_all.TestPipeline.test_sample_files) ... ok
+test_edge_cases (test_all.TestSorting.test_edge_cases) ... ok
+test_matches_python_sorted (test_all.TestSorting.test_matches_python_sorted) ... ok
+test_stable_and_tiebreak (test_all.TestSorting.test_stable_and_tiebreak) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.036s
+
+OK
